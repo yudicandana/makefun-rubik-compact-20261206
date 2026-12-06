@@ -1,1 +1,1 @@
-f=require('fs');i=p=11;for(n of f.readFileSync('d','hex'))+(n='0x'+n)?f.appendFileSync(d+'/solution.txt','LBURFD'[(p+=n%5+1)%6]+" 2'"[n%3]+' '):f.mkdirSync(d='/output/i0'+(--i>9|0)+i%10)
+f=require('fs');i=p=9;for(n of f.readFileSync('/bot/d','hex'))+(n='0x'+n)?f.appendFileSync(d+'/solution.txt','LBURFD'[(p+=n%5+1)%6]+" 2'"[n%3]+' '):f.mkdirSync(d='/output/i0'+(!i|0)+i--)
